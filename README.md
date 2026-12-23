@@ -1,5 +1,7 @@
 # Amigo Secreto
 
+**[Testar online](https://nayaractezza.github.io/amigo-secreto/)**
+
 Página simples para sortear um nome em uma lista de amigos. Fiz este projeto para praticar lógica de programação com HTML, CSS e JavaScript.
 
 ![Ilustração do projeto Amigo Secreto](assets/amigo-secreto.png)
