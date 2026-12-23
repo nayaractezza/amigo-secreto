@@ -9,7 +9,7 @@ Página simples para sortear um nome em uma lista de amigos. Fiz este projeto pa
 - Adiciona nomes à lista e mostra todos na tela.
 - Avisa quando o campo de nome está vazio.
 - Sorteia um nome da lista e mostra o resultado.
-- Avisa quando ainda não há nomes para sortear.
+- Avisa quando há menos de dois nomes para sortear.
 
 Os nomes ficam só na memória da página: ao recarregar, a lista recomeça vazia.
 
