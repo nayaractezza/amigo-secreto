@@ -1,32 +1,49 @@
 # Amigo Secreto
 
-## Descrição
-Este é um projeto simples para realizar sorteios de "Amigo Secreto". Os participantes inserem seus nomes e o sistema escolhe aleatoriamente um nome da lista. O objetivo do projeto é fortalecer habilidades em lógica de programação utilizando HTML, CSS e JavaScript.
+Página simples para sortear um nome em uma lista de amigos. Fiz este projeto para praticar lógica de programação com HTML, CSS e JavaScript.
 
-## Funcionalidades
-- Adicionar nomes à lista de participantes.
-- Sortear um amigo secreto aleatoriamente.
-- Exibir o nome sorteado na tela.
+![Ilustração do projeto Amigo Secreto](assets/amigo-secreto.png)
 
-## Tecnologias Utilizadas
-- HTML5
-- CSS3
-- JavaScript
+## O que ela faz
 
-## Como Usar
-1.   Clone este repositório:
-   git clone https://github.com/NayCTezza1/amigo-secreto
+- Adiciona nomes à lista e mostra todos na tela.
+- Avisa quando o campo de nome está vazio.
+- Sorteia um nome da lista e mostra o resultado.
+- Avisa quando ainda não há nomes para sortear.
 
-2.  Acesse a pasta do projeto:
-cd amigo-secreto
+Os nomes ficam só na memória da página: ao recarregar, a lista recomeça vazia.
 
-3. Abra o arquivo index.html no navegador.
+## Como usar
 
-## Estrutura do Projeto
+1. Clone o repositório e entre na pasta:
+
+   ```bash
+   git clone https://github.com/nayaractezza/amigo-secreto.git
+   cd amigo-secreto
+   ```
+
+2. Abra o arquivo `index.html` no navegador. Não precisa instalar nada.
+3. Digite um nome e clique em **Adicionar**. Repita para cada pessoa.
+4. Clique em **Sortear amigo** para ver o resultado.
+
+## Como funciona
+
+A lógica está no `app.js`, em três funções:
+
+- `adicionarAmigo()`: valida o campo, guarda o nome em um array e limpa o campo.
+- `atualizaLista()`: percorre o array e recria a lista na tela.
+- `sortearAmigo()`: escolhe uma posição do array com `Math.random()` e exibe o nome sorteado.
+
+## Estrutura
+
 ```plaintext
-Amigo Secreto/
-│-- index.html   # Estrutura da página
-│-- style.css    # Estilização da página
-│-- app.js       # Lógica de programação
-│-- assets/      # Imagens e ícones
+amigo-secreto/
+├── index.html   # Estrutura da página
+├── style.css    # Estilos
+├── app.js       # Lógica do sorteio
+└── assets/      # Imagens
+```
 
+## Tecnologias
+
+`HTML` `CSS` `JavaScript`
