@@ -34,7 +34,7 @@ function atualizaLista() {
 
 function sortearAmigo() {
 
-    if(amigos.length == 0) {
+    if(amigos.length < 2) {
         alert('Por favor, adicione pelo menos dois amigos para o sorteio.');
         return;
     }
